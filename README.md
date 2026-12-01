@@ -44,6 +44,15 @@ Esto se puede ver desde:
 - Redis.
 - Git y GitHub.
 
+## Requisitos del proyecto
+
+Para ejecutar la aplicación se necesita:
+
+- Tener Docker instalado.
+- Tener Docker Compose disponible.
+- Disponer de conexión a Internet para descargar las imágenes necesarias.
+- Tener los puertos 8081 y 8082 libres.
+
 Autoría
 Proyecto realizado por [Pedro Jorge], alumno del IES San Bartolomé.
 
